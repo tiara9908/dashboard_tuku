@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuku Sales Monitor</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">T</div>
+      <div><strong>Tuku Monitor</strong><span>Sales Intelligence</span></div>
+    </div>
+    <nav>
+      <a class="active" href="#overview"><span>▦</span> Overview</a>
+      <a href="#trend"><span>⌁</span> Trend Penjualan</a>
+      <a href="#branches"><span>⌂</span> Cabang</a>
+      <a href="#products"><span>◈</span> Produk</a>
+      <a href="#transactions"><span>≡</span> Transaksi</a>
+      <a href="#data"><span>▤</span> Data Kita</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="live-dot"></span>
+      <div><strong>Data siap</strong><small id="dataStatus">Memuat JSON...</small></div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">MONITORING PENJUALAN</p>
+        <h1>Trend Penjualan Kopi Tuku</h1>
+        <p class="subtitle">Pantau performa pendapatan, volume, cabang, dan produk dalam satu tampilan.</p>
+      </div>
+      <div class="updated"><span>Terakhir diperbarui</span><strong id="updatedAt">-</strong></div>
+    </header>
+
+    <section class="filters" aria-label="Filter dashboard">
+      <label>Dari<input type="date" id="startDate"></label>
+      <label>Hingga<input type="date" id="endDate"></label>
+      <label>Cabang<select id="branchFilter"><option value="">Semua cabang</option></select></label>
+      <label>Kategori<select id="categoryFilter"><option value="">Semua kategori</option></select></label>
+      <label>Pembayaran<select id="paymentFilter"><option value="">Semua metode</option></select></label>
+      <button id="resetFilters" type="button">Reset filter</button>
+    </section>
+
+    <div id="errorPanel" class="error-panel" hidden></div>
+
+    <section id="overview" class="kpi-grid">
+      <article class="kpi-card accent">
+        <div class="kpi-top"><span>Pendapatan</span><i>Rp</i></div>
+        <strong id="revenueKpi">-</strong>
+        <small id="revenueChange">Menunggu data</small>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-top"><span>Unit Terjual</span><i>◆</i></div>
+        <strong id="unitsKpi">-</strong>
+        <small id="unitsDetail">Menunggu data</small>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-top"><span>Nilai Transaksi</span><i>↗</i></div>
+        <strong id="averageKpi">-</strong>
+        <small>Rata-rata per baris transaksi</small>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-top"><span>Jumlah Transaksi</span><i>≡</i></div>
+        <strong id="transactionKpi">-</strong>
+        <small id="transactionDetail">Menunggu data</small>
+      </article>
+      <article class="kpi-card employee-card">
+        <div class="kpi-top"><span>Performa Karyawan</span><i>★</i></div>
+        <strong id="employeeKpi">-</strong>
+        <small id="employeeDetail">Karyawan dengan pendapatan tertinggi</small>
+      </article>
+    </section>
+
+    <section id="trend" class="panel trend-panel">
+      <div class="panel-head">
+        <div><p class="eyebrow">PERFORMA BULANAN</p><h2>Trend Pendapatan</h2></div>
+        <div class="legend"><span><i class="legend-dot"></i>Pendapatan</span><span><i class="legend-line"></i>Unit terjual</span></div>
+      </div>
+      <div id="trendChart" class="chart chart-large" aria-label="Grafik trend pendapatan"></div>
+    </section>
+
+    <section class="two-col">
+      <article id="branches" class="panel">
+        <div class="panel-head"><div><p class="eyebrow">PERBANDINGAN</p><h2>Pendapatan per Cabang</h2></div></div>
+        <div id="branchChart" class="chart chart-medium" aria-label="Grafik pendapatan cabang"></div>
+      </article>
+      <article id="products" class="panel">
+        <div class="panel-head"><div><p class="eyebrow">TOP PERFORMANCE</p><h2>Produk Terlaris</h2></div></div>
+        <div id="productChart" class="product-list" aria-label="Daftar produk terlaris"></div>
+      </article>
+    </section>
+
+    <section class="two-col lower">
+      <article class="panel">
+        <div class="panel-head"><div><p class="eyebrow">KOMPOSISI</p><h2>Metode Pembayaran</h2></div></div>
+        <div id="paymentChart" class="payment-layout"></div>
+      </article>
+      <article class="panel insight-panel">
+        <div class="panel-head"><div><p class="eyebrow">RINGKASAN OTOMATIS</p><h2>Insight Cepat</h2></div></div>
+        <div id="insights" class="insights"></div>
+      </article>
+    </section>
+
+    <section id="transactions" class="panel table-panel">
+      <div class="panel-head">
+        <div><p class="eyebrow">DETAIL DATA</p><h2>Transaksi Terbaru</h2></div>
+        <span id="tableCount" class="table-count"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Tanggal</th><th>Cabang</th><th>Produk</th><th>Kategori</th><th>Jumlah</th><th>Harga</th><th>Pembayaran</th><th>Nilai</th></tr></thead>
+          <tbody id="transactionTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="data" class="panel data-panel">
+      <div class="panel-head data-head">
+        <div><p class="eyebrow">DATA MENTAH</p><h2>Data Kita</h2></div>
+        <span id="rawCount" class="table-count"></span>
+      </div>
+      <div class="data-toolbar">
+        <label>Cari data<input type="search" id="dataSearch" placeholder="Tanggal, cabang, produk, karyawan..."></label>
+        <label>Baris per halaman<select id="pageSize"><option value="20">20</option><option value="40">40</option><option value="60">60</option><option value="120">120</option></select></label>
+      </div>
+      <div class="table-wrap">
+        <table class="raw-table">
+          <thead><tr><th>No.</th><th>Tanggal</th><th>Cabang</th><th>Produk</th><th>Kategori</th><th>Jumlah</th><th>Harga</th><th>Pembayaran</th><th>Karyawan</th><th>Nilai</th></tr></thead>
+          <tbody id="rawTable"></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <button id="prevPage" type="button">← Sebelumnya</button>
+        <span id="pageInfo"></span>
+        <button id="nextPage" type="button">Selanjutnya →</button>
+      </div>
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1202 @@
+[
+  {
+    "tanggal": "2026-01-03",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 28,
+    "harga": 12000,
+    "pembayaran": "Kartu",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-01-05",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 37,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-01-07",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 25,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-01-09",
+    "cabang": "Cabang A",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 22,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-01-10",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 37,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-01-10",
+    "cabang": "Cabang A",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 40,
+    "harga": 12000,
+    "pembayaran": "Kartu",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-01-10",
+    "cabang": "Cabang C",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 16,
+    "harga": 12000,
+    "pembayaran": "Tunai",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-01-10",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 61,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-01-12",
+    "cabang": "Cabang A",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 28,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-01-12",
+    "cabang": "Cabang A",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 20,
+    "harga": 26000,
+    "pembayaran": "Tunai",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-01-13",
+    "cabang": "Cabang B",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 16,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-01-13",
+    "cabang": "Cabang A",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 17,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-01-13",
+    "cabang": "Cabang A",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 20,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-01-15",
+    "cabang": "Cabang A",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 25,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-01-16",
+    "cabang": "Cabang A",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 21,
+    "harga": 26000,
+    "pembayaran": "Tunai",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-01-18",
+    "cabang": "Cabang C",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 17,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-01-21",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 61,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-01-24",
+    "cabang": "Cabang C",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 16,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-01-28",
+    "cabang": "Cabang B",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 20,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-01-28",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 19,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-02-01",
+    "cabang": "Cabang B",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 22,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-02-02",
+    "cabang": "Cabang B",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 15,
+    "harga": 24000,
+    "pembayaran": "Tunai",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-02-02",
+    "cabang": "Cabang C",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 11,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-02-03",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 26,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-02-04",
+    "cabang": "Cabang A",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 19,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-02-04",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 18,
+    "harga": 24000,
+    "pembayaran": "Kartu",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-02-05",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 15,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-02-05",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 49,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-02-06",
+    "cabang": "Cabang C",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 12,
+    "harga": 26000,
+    "pembayaran": "Tunai",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-02-10",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 39,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-02-12",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 12,
+    "harga": 15000,
+    "pembayaran": "Kartu",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-02-12",
+    "cabang": "Cabang C",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 13,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-02-12",
+    "cabang": "Cabang C",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 15,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-02-14",
+    "cabang": "Cabang A",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 27,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-02-15",
+    "cabang": "Cabang A",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 31,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-02-17",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 63,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-02-18",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 13,
+    "harga": 15000,
+    "pembayaran": "Tunai",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-02-23",
+    "cabang": "Cabang A",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 19,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-02-23",
+    "cabang": "Cabang B",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 18,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-02-24",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 18,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-03-01",
+    "cabang": "Cabang C",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 16,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-03-02",
+    "cabang": "Cabang B",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 16,
+    "harga": 24000,
+    "pembayaran": "Kartu",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-03-03",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 65,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-03-06",
+    "cabang": "Cabang C",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 18,
+    "harga": 12000,
+    "pembayaran": "Tunai",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-03-06",
+    "cabang": "Cabang A",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 25,
+    "harga": 26000,
+    "pembayaran": "Tunai",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-03-07",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 33,
+    "harga": 12000,
+    "pembayaran": "Tunai",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-03-07",
+    "cabang": "Cabang A",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 32,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-03-07",
+    "cabang": "Cabang B",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 26,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-03-08",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 31,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-03-09",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 49,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-03-10",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 39,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-03-17",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 15,
+    "harga": 15000,
+    "pembayaran": "Tunai",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-03-17",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 75,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-03-17",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 55,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-03-19",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 65,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-03-21",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 30,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-03-22",
+    "cabang": "Cabang C",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 17,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-03-23",
+    "cabang": "Cabang C",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 14,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-03-26",
+    "cabang": "Cabang B",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 17,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-03-28",
+    "cabang": "Cabang B",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 25,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-04-01",
+    "cabang": "Cabang A",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 17,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-04-02",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 42,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-04-03",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 68,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-04-04",
+    "cabang": "Cabang A",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 42,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-04-05",
+    "cabang": "Cabang B",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 26,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-04-06",
+    "cabang": "Cabang A",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 20,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-04-07",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 18,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-04-07",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 51,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-04-07",
+    "cabang": "Cabang A",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 32,
+    "harga": 12000,
+    "pembayaran": "Kartu",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-04-10",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 32,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-04-10",
+    "cabang": "Cabang C",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 14,
+    "harga": 24000,
+    "pembayaran": "Tunai",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-04-16",
+    "cabang": "Cabang C",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 17,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-04-18",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 33,
+    "harga": 24000,
+    "pembayaran": "Tunai",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-04-20",
+    "cabang": "Cabang A",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 31,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-04-21",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 31,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-04-23",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 26,
+    "harga": 12000,
+    "pembayaran": "Tunai",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-04-24",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 19,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-04-25",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 71,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-04-25",
+    "cabang": "Cabang A",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 38,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-04-27",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 58,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-05-02",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 55,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-05-02",
+    "cabang": "Cabang C",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 21,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-05-02",
+    "cabang": "Cabang C",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 21,
+    "harga": 24000,
+    "pembayaran": "Tunai",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-05-02",
+    "cabang": "Cabang B",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 24,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-05-04",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 43,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-05-06",
+    "cabang": "Cabang A",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 34,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-05-07",
+    "cabang": "Cabang B",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 22,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-05-07",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 35,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-05-09",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 20,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-05-10",
+    "cabang": "Cabang B",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 26,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-05-14",
+    "cabang": "Cabang B",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 22,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-05-18",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 51,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-05-19",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 57,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-05-19",
+    "cabang": "Cabang A",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 33,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-05-19",
+    "cabang": "Cabang C",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 15,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-05-24",
+    "cabang": "Cabang C",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 21,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-05-26",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 51,
+    "harga": 20000,
+    "pembayaran": "Kartu",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-05-27",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 40,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-05-27",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 18,
+    "harga": 12000,
+    "pembayaran": "Tunai",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-05-28",
+    "cabang": "Cabang A",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 18,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-06-03",
+    "cabang": "Cabang B",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 27,
+    "harga": 26000,
+    "pembayaran": "Tunai",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-06-04",
+    "cabang": "Cabang C",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 18,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-06-05",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 62,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-06-05",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 43,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-06-07",
+    "cabang": "Cabang A",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 36,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-06-08",
+    "cabang": "Cabang B",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 65,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-06-09",
+    "cabang": "Cabang B",
+    "produk": "Cappuccino",
+    "kategori": "Kopi",
+    "jumlah": 24,
+    "harga": 26000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-06-09",
+    "cabang": "Cabang B",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 18,
+    "harga": 15000,
+    "pembayaran": "Tunai",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-06-10",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 25,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Nisa"
+  },
+  {
+    "tanggal": "2026-06-10",
+    "cabang": "Cabang C",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 17,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Sari"
+  },
+  {
+    "tanggal": "2026-06-12",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 27,
+    "harga": 24000,
+    "pembayaran": "Kartu",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-06-13",
+    "cabang": "Cabang B",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 32,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Maya"
+  },
+  {
+    "tanggal": "2026-06-13",
+    "cabang": "Cabang B",
+    "produk": "Americano",
+    "kategori": "Kopi",
+    "jumlah": 30,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Ardi"
+  },
+  {
+    "tanggal": "2026-06-14",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 33,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-06-15",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 47,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Reza"
+  },
+  {
+    "tanggal": "2026-06-16",
+    "cabang": "Cabang A",
+    "produk": "Es Cokelat",
+    "kategori": "Non-Kopi",
+    "jumlah": 33,
+    "harga": 24000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  },
+  {
+    "tanggal": "2026-06-18",
+    "cabang": "Cabang A",
+    "produk": "Es Teh",
+    "kategori": "Non-Kopi",
+    "jumlah": 37,
+    "harga": 12000,
+    "pembayaran": "QRIS",
+    "karyawan": "Raka"
+  },
+  {
+    "tanggal": "2026-06-27",
+    "cabang": "Cabang A",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 96,
+    "harga": 20000,
+    "pembayaran": "Tunai",
+    "karyawan": "Dinda"
+  },
+  {
+    "tanggal": "2026-06-28",
+    "cabang": "Cabang C",
+    "produk": "Es Kopi Susu Tetangga",
+    "kategori": "Kopi",
+    "jumlah": 55,
+    "harga": 20000,
+    "pembayaran": "QRIS",
+    "karyawan": "Fajar"
+  },
+  {
+    "tanggal": "2026-06-28",
+    "cabang": "Cabang A",
+    "produk": "Roti Cokelat",
+    "kategori": "Makanan",
+    "jumlah": 29,
+    "harga": 15000,
+    "pembayaran": "QRIS",
+    "karyawan": "Bima"
+  }
+]
